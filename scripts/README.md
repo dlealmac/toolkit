@@ -2,13 +2,12 @@
 
 Utility scripts for blockchain analysis and monitoring.
 
-## Scripts
 
-### rsk-stats.sh
+## rsk-stats.sh
 
 RSK Network Performance Dashboard - Analyzes block and transaction metrics from RSK-compatible networks.
 
-#### Features
+### Features
 
 - Block timing analysis (average, min/max block times)
 - Transaction throughput metrics (TPS, transactions per block)
@@ -20,13 +19,13 @@ RSK Network Performance Dashboard - Analyzes block and transaction metrics from 
   - REMASC reward transactions
   - Bridge transactions
 
-#### Requirements
+### Requirements
 
 - `curl`
 - `jq`
 - `bc`
 
-#### Usage
+### Usage
 
 ```bash
 # Analyze last 100 blocks from localhost
@@ -45,7 +44,7 @@ RSK Network Performance Dashboard - Analyzes block and transaction metrics from 
 ./rsk-stats.sh -r https://public-node.testnet.rsk.co
 ```
 
-#### Options
+### Options
 
 | Option | Description |
 |--------|-------------|
@@ -57,11 +56,11 @@ RSK Network Performance Dashboard - Analyzes block and transaction metrics from 
 
 ---
 
-### block-stats.sh
+## block-stats.sh
 
 Block Statistics Report - Lists blocks with transaction count, gas usage, and timing in a formatted table.
 
-#### Features
+### Features
 
 - Per-block statistics in tabular format
 - Transaction count per block
@@ -69,13 +68,13 @@ Block Statistics Report - Lists blocks with transaction count, gas usage, and ti
 - Block time calculation (time since previous block)
 - Summary with totals and averages
 
-#### Requirements
+### Requirements
 
 - `curl`
 - `jq`
 - `bc`
 
-#### Usage
+### Usage
 
 ```bash
 # List last 20 blocks from localhost
@@ -91,7 +90,7 @@ Block Statistics Report - Lists blocks with transaction count, gas usage, and ti
 ./block-stats.sh -r https://public-node.rsk.co
 ```
 
-#### Options
+### Options
 
 | Option | Description |
 |--------|-------------|
@@ -101,7 +100,7 @@ Block Statistics Report - Lists blocks with transaction count, gas usage, and ti
 | `-n, --blocks NUM` | Number of recent blocks to list (default: 20) |
 | `-h, --help` | Show help |
 
-#### Sample Output
+### Sample Output
 
 ```
 ╔═══════════════════════════════════════════════════════════════════════════╗
